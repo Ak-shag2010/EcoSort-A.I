@@ -1,0 +1,7 @@
+{
+  "name": "EcoSort AI: E-Waste Classifier",
+  "description": "An intelligent e-waste classification system that uses real-time computer vision to identify and sort electronic waste into Metal, Plastic, and Battery categories for efficient recycling.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
